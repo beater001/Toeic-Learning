@@ -1,0 +1,75 @@
+{
+  "set_id": "L2-20261215-01",
+  "part": 2,
+  "topic": "office routine and meeting logistics",
+  "difficulty": "mixed",
+  "note": "Part 2: the question or statement is heard only in the audio. The learner sees only A, B, C. Response text is kept in the answer key and transcript.",
+  "items": [
+    {
+      "id": "L2-001",
+      "part": 2,
+      "difficulty": "easy",
+      "question": "Listen to the question and choose the best response.",
+      "spoken_prompt": "Where did you leave the signed contracts from Tuesday's meeting?",
+      "options": ["A", "B", "C"],
+      "responses_in_audio": {
+        "A": "They're in the top drawer of the filing cabinet.",
+        "B": "Yes, I met with him on Tuesday.",
+        "C": "The meeting lasted about an hour."
+      },
+      "answer": 1,
+      "explanation": "The question asks for a location (\"Where\"). Only response A gives a place, the top drawer of the filing cabinet. Response B repeats \"Tuesday\" and answers a yes/no question that was never asked; response C repeats \"meeting\" but describes duration, not location.",
+      "evidence": "Where did you leave the signed contracts from Tuesday's meeting? / They're in the top drawer of the filing cabinet.",
+      "trap_tags": ["repeated-word", "wrong-wh", "yes-no-answer"],
+      "vocab": [
+        {"word": "signed contract", "definition": "a legal agreement that both sides have already written their names on"},
+        {"word": "filing cabinet", "definition": "a piece of office furniture with drawers used to store documents"},
+        {"word": "top drawer", "definition": "the highest storage compartment in a desk or cabinet"}
+      ]
+    },
+    {
+      "id": "L2-002",
+      "part": 2,
+      "difficulty": "medium",
+      "question": "Listen to the statement and choose the best response.",
+      "spoken_prompt": "I'm afraid the projector in the conference room has stopped working, and the client presentation begins in ten minutes.",
+      "options": ["A", "B", "C"],
+      "responses_in_audio": {
+        "A": "I'll contact the technical support team right away.",
+        "B": "No, I haven't met the client before.",
+        "C": "The conference room is on the second floor."
+      },
+      "answer": 1,
+      "explanation": "The speaker reports a broken projector ten minutes before a presentation, so the expected response is an offer to fix the problem. Response A promises immediate action. Response B treats the statement as a yes/no question about meeting the client, and response C gives a location nobody asked for.",
+      "evidence": "the projector in the conference room has stopped working, and the client presentation begins in ten minutes. / I'll contact the technical support team right away.",
+      "trap_tags": ["offer-of-help", "repeated-word", "wrong-action"],
+      "vocab": [
+        {"word": "projector", "definition": "a device that shows images or slides on a screen or wall"},
+        {"word": "technical support", "definition": "the team that fixes equipment and software problems"},
+        {"word": "right away", "definition": "immediately, without delay"}
+      ]
+    },
+    {
+      "id": "L2-003",
+      "part": 2,
+      "difficulty": "hard",
+      "question": "Listen to the question and choose the best response.",
+      "spoken_prompt": "Why don't we move the budget review to Thursday afternoon?",
+      "options": ["A", "B", "C"],
+      "responses_in_audio": {
+        "A": "Because the final figures aren't ready yet.",
+        "B": "Thursday afternoon is fine - I'm free after two.",
+        "C": "I haven't reviewed the budget this month."
+      },
+      "answer": 2,
+      "explanation": "\"Why don't we ...\" is a polite suggestion, not a request for a reason, so the natural answer agrees or disagrees with the new time. Response B accepts Thursday afternoon. Response A is the classic trap: it answers \"why\" with \"because\" about the wrong thing, and response C repeats \"review\" and \"budget\" without responding to the proposal.",
+      "evidence": "Why don't we move the budget review to Thursday afternoon? / Thursday afternoon is fine - I'm free after two.",
+      "trap_tags": ["suggestion-not-wh", "because-distractor", "repeated-word"],
+      "vocab": [
+        {"word": "budget review", "definition": "a meeting where spending plans and costs are examined"},
+        {"word": "move (a meeting)", "definition": "to change the time or date of an appointment"},
+        {"word": "figures", "definition": "numbers, especially financial data"}
+      ]
+    }
+  ]
+}

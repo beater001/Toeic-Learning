@@ -1,0 +1,2123 @@
+EXAMINEE
+HANDBOOK
+
+
+
+
+Computer-delivered testing
+Table of Contents
+About the TOEIC® Speaking and Writing Tests. ........................................................................................ 3
+    TOEIC® Speaking Test Format. .................................................................................................................................. 3
+    TOEIC® Writing Test Format. ...................................................................................................................................... 4
+    Keyboard Requirements ............................................................................................................................................ 4
+
+Frequently Asked Questions........................................................................................................................ 5
+    Who takes the TOEIC® Speaking and Writing tests? ........................................................................................ 5
+    Why take the TOEIC Speaking and Writing tests? ............................................................................................. 5
+    Who uses the TOEIC Speaking and Writing tests?............................................................................................. 5
+    When and where can I take the TOEIC Speaking and Writing tests?.......................................................... 6
+    How often can I take the TOEIC Speaking and Writing tests?....................................................................... 6
+    How much do the TOEIC Speaking and Writing tests cost? . ........................................................................ 6
+    What score do I need to “pass” the TOEIC Speaking and Writing tests? .................................................... 6
+    What context do questions in the TOEIC Speaking and Writing tests present? .................................... 6
+    If I have a disability, can I still take the TOEIC Speaking and Writing tests? . ........................................... 7
+    How long does it take to receive scores for the TOEIC Speaking and Writing tests after an
+    administration? ............................................................................................................................................................. 7
+    Do the TOEIC Speaking and Writing tests measure the proficiency of listening and
+    reading skills indirectly?. ............................................................................................................................................ 7
+    Which should I take first, the TOEIC® Listening and Reading test or the TOEIC Speaking
+    and Writing tests?. ........................................................................................................................................................ 7
+
+Preparing to Take the TOEIC® Speaking and Writing Tests..................................................................... 8
+    How to Get Ready to Take the TOEIC® Speaking and Writing Tests ............................................................ 8
+
+Test Day Procedures....................................................................................................................................... 9
+    During the Test Administration. .............................................................................................................................. 9
+    Identification Requirements . ................................................................................................................................... 9
+    Testing Procedures and Regulations ...................................................................................................................11
+    Report Suspicious Behavior.....................................................................................................................................13
+    Dismissal from a Testing Session ..........................................................................................................................13
+
+Sample Questions........................................................................................................................................15
+    Sample Speaking Test. ..............................................................................................................................................15
+    Read a Text Aloud. ......................................................................................................................................................16
+    Describe a Picture.......................................................................................................................................................18
+    Respond to Questions...............................................................................................................................................20
+    Respond to Questions Using Information Provided.......................................................................................21
+    Express an Opinion ....................................................................................................................................................23
+    Sample Writing Test....................................................................................................................................................25
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                                                                                          1
+    Write a Sentence Based on a Picture. ..................................................................................................................26
+    Respond to a Written Request . .............................................................................................................................28
+    Write an Opinion Essay . ...........................................................................................................................................30
+
+Score Reporting............................................................................................................................................32
+    TOEIC® Speaking and Writing Official Score Certificate ...............................................................................32
+    TOEIC® Speaking and Writing Official Score Report ......................................................................................33
+    Score Holds and Cancellations ..............................................................................................................................33
+
+TOEIC® Speaking and Writing Test Scores. ..............................................................................................34
+    Test Fairness and Score Use.....................................................................................................................................34
+    Interpreting Scores.....................................................................................................................................................34
+    Release of Test Results ..............................................................................................................................................34
+    Official Score Certificates and Score Reports ...................................................................................................34
+    Scaled Scores ...............................................................................................................................................................35
+    Score Proficiency Descriptors ................................................................................................................................35
+    Score Review Requests . ...........................................................................................................................................36
+    Testing Irregularities . ................................................................................................................................................36
+    Plagiarism . ....................................................................................................................................................................36
+    Test Score Data Retention .......................................................................................................................................36
+    Rating of Speaking and Writing Responses . ....................................................................................................37
+    Proficiency Descriptors: ...........................................................................................................................................38
+      Speaking .........................................................................................................................................................................................38
+    Proficiency Descriptors: ...........................................................................................................................................41
+      Writing . ...........................................................................................................................................................................................41
+    Score Reliability . .........................................................................................................................................................44
+
+Policies and Guidelines for the Use of TOEIC® Speaking and Writing Test Scores . .........................45
+    Introduction .................................................................................................................................................................45
+    Policies . ..........................................................................................................................................................................45
+    Confidentiality . ...........................................................................................................................................................45
+    Encouragement of Appropriate Use and Investigation of Reported Misuse........................................46
+    Score Verification . ......................................................................................................................................................46
+    Guidelines .....................................................................................................................................................................46
+    Normally Appropriate Uses and Misuses of TOEIC Speaking and Writing Test Scores . ....................47
+    Comments ....................................................................................................................................................................47
+
+
+For more information, visit us on the web at                                                                                                   Mail:
+www.ets.org/toeic or contact your local E T S Preferred                                                                                        TOEIC® Program
+Network (EPN) office. A list of local EPN offices can be                                                                                       Educational Testing Service
+found on the web at www.ets.org/toeic. If there is no                                                                                          Rosedale Road
+EPN office in your country, please contact us at either                                                                                        Princeton, NJ 08541
+address.                                                                                                                                       Phone: 1-609-771-7170
+                                                                                                                                               Email: TOEIC@ets.org
+
+
+
+2                                                     EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+About the TOEIC® Speaking and Writing Tests
+The TOEIC® Speaking and Writing tests are English-language proficiency tests for people whose native
+language is not English. They were developed to assess the English-language speaking and writing skills
+needed in the workplace and everyday life. TOEIC® Speaking and Writing scores indicate how well a
+person can communicate in English with others in a business setting. The test does not require specialized
+knowledge or vocabulary beyond that of a person who uses English in everyday workplace activities. When
+the TOEIC Speaking and Writing tests are taken together with the TOEIC® Listening and Reading test, they
+provide a reliable measurement of all four English language communication skills.
+
+
+TOEIC® Speaking Test Format
+The TOEIC® Speaking test is designed to measure a person’s ability to communicate in spoken English in the
+context of daily life and the global workplace. The test is composed of eleven tasks and takes approximately
+20 minutes to complete. The range of ability among English learners who will take the TOEIC Speaking test
+is expected to be broad; that is, both very capable speakers and speakers of limited ability can take the test.
+The test is designed to provide information about language ability to speakers across a range of language
+proficiency levels. To this end, the tasks are organized to support the following three claims.
+
+1. The test taker can generate language intelligible to native and proficient nonnative English speakers.
+2. The test taker can select appropriate language to carry out routine social and occupational interactions (such
+   as giving and receiving directions, asking for and giving information, asking for and giving clarification, making
+   purchases, and greetings and introductions).
+3. The test taker can create connected, sustained discourse appropriate to typical daily life and the workplace.
+These claims are meant to be hierarchical. A test taker who can successfully complete the tasks that support
+the third claim will probably be very successful at carrying out the tasks that support the first and second
+claims. Conversely, the tasks that support the third claim will distinguish between moderately high-level
+speakers and very high-level speakers.
+
+The following table shows how the tasks in the TOEIC Speaking test are organized.
+
+    Question                                   Task                                  Evaluation Criteria
+                                                                                 • Pronunciation
+        1–2                              Read a text aloud
+                                                                                 • Intonation and stress
+                                                                                 All of the above, plus
+                                                                                 • Grammar,
+        3–4                             Describe a picture
+                                                                                 • Vocabulary, and
+                                                                                 • Cohesion
+                                                                                 All of the above, plus
+        5–7                           Respond to questions                       • Relevance of content and
+                                                                                 • Completeness of content
+
+        8–10           Respond to questions using information provided           All of the above
+
+         11                             Express an opinion                       All of the above
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                            3
+TOEIC® Writing Test Format
+The TOEIC® Writing test is designed to measure a person’s ability to use written English to perform
+communication tasks that are typical of daily life and the global workplace. The test is composed of eight
+tasks and takes approximately one hour to complete. As with the TOEIC Speaking test, the range of ability
+among English learners who will take the TOEIC Writing test is expected to be broad. The test is designed to
+provide useful information about test takers across a range of language proficiency levels.
+
+The tasks in the TOEIC Writing test are organized to support the following three claims about test taker
+performance.
+
+1. The test taker can produce well-formed sentences, including both simple and complex sentences.
+2. The test taker can produce multisentence-length text to convey straightforward information, questions,
+   instructions, narratives, etc.
+3. The test taker can produce multiparagraph-length text to express complex ideas, using reasons, evidence, and
+   extended explanations as appropriate.
+Because these claims are hierarchical, task difficulty increases as the test taker progresses through the test.
+The first claim describes test takers at lower levels of English-language proficiency. Test takers who can
+successfully complete the tasks that support the second and third claims will probably be very successful at
+carrying out the tasks that support the first claim. At the same time, the tasks that support the third claim
+will distinguish between moderately high-level and very high-level writers of English.
+
+The following table shows how the tasks in the TOEIC Writing test are organized.
+
+    Question                             Task                                 Evaluation Criteria
+                                                                      • Grammar
+        1–5              Write a sentence based on a picture          • Relevance of the sentences to the
+                                                                        pictures
+                                                                      • Quality and variety of your sentences
+        6–7                  Respond to a written request             • Vocabulary
+                                                                      • Organization
+                                                                      • Whether the opinion is supported
+                                                                        with reasons and/or examples
+         8                      Write an opinion essay                • Grammar
+                                                                      • Vocabulary
+                                                                      • Organization
+
+
+
+Keyboard Requirements
+The TOEIC® Speaking and Writing tests are administered on a standard English-language (QWERTY)
+computer keyboard. QWERTY is the most common modern-day keyboard layout on English-language
+computer keyboards. It takes its name from the first six letters displayed at the top of the keyboard. It is
+recommended that you practice typing on a QWERTY keyboard before taking the TOEIC Speaking and
+Writing tests.
+
+
+
+
+4                              EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Frequently Asked Questions
+
+Who takes the TOEIC® Speaking and Writing tests?
+• Personnel who use English in real-life work settings, such as businesses, hotels, hospitals, restaurants,
+  international meetings, conventions, and sporting events
+• Managerial, sales, and technical employees in international business, commerce, and industry who require
+  English for their work
+• Government agencies looking to make informed decisions
+• Academic institutions preparing for student admissions, placement and exiting, as well as measuring the
+  effectiveness of their English-language training programs
+• Individuals who are preparing to enter the workplace
+• Candidates for training to be conducted in English
+• Individuals in English-language training programs
+
+
+Why take the TOEIC Speaking and Writing tests?
+The TOEIC® program is the global standard for assessing English-language communication skills needed
+in the workplace. The TOEIC® tests are the most widely used around the world with more than 14,000
+organizations across more than 160 countries trusting TOEIC® scores to inform the decisions that matter. As a
+fair and objective measure of English proficiency, the TOEIC® Speaking and Writing tests will enable you to
+
+• verify your current level of English proficiency,
+• qualify for a new position and/or promotion in a company,
+• enhance your professional credentials,
+• monitor your progress in English,
+• set your own learning goals, and
+• involve your employer in advancing your English ability.
+
+
+Who uses the TOEIC Speaking and Writing tests?
+Many leading companies, academic institutions, and language programs worldwide rely on the TOEIC
+Speaking and Writing tests as a fair, objective measure of English-language proficiency for students and
+business professionals. Individuals who take the test include:
+
+• employees who work at hotels, hospitals, restaurants, international meetings, conventions, and sporting
+  events and need to use English on a daily basis
+• individuals employed in managerial, sales, and technical positions in international business, commerce,
+  and industry who use English to communicate in their jobs
+• new entrants to the workforce
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                       5
+When and where can I take the TOEIC Speaking and
+Writing tests?
+The TOEIC Speaking and Writing tests are available throughout the world. Testing can be arranged through
+corporations or other organizations that ask employees, job applicants, or students to take the TOEIC
+Speaking and Writing tests. In addition, many language-training programs and schools offer TOEIC® testing.
+If testing has not been arranged through your organization, you can contact your local ETS Preferred
+Network (EPN) office to find out when and where you can take the tests.
+
+
+How often can I take the TOEIC Speaking and Writing tests?
+Public testing for the TOEIC Speaking and Writing tests is scheduled by the local EPN office. Contact your
+local EPN office for more information on test dates, locations, and how to register.
+
+Institutional testing is scheduled by your institution and can be taken as offered. Contact your institution for
+more information.
+
+
+How much do the TOEIC Speaking and Writing tests cost?
+Prices for the TOEIC Speaking and Writing tests vary worldwide. To inquire about pricing in your area, contact
+your local EPN office.
+
+
+What score do I need to “pass” the TOEIC Speaking and
+Writing tests?
+The TOEIC Speaking and Writing tests are not the kind of tests that one passes or fails. Not every job or
+task requires the same level of English proficiency. The TOEIC Speaking and Writing tests measure many
+levels of ability, allowing people to demonstrate what they currently can accomplish in English. The single,
+continuous scale also makes it possible for learners to set attainable goals and to measure their progress as
+their English improves.
+
+Many companies use the TOEIC Speaking and Writing tests to set their own score standards based on the
+levels of English necessary to carry out particular responsibilities. Your company may require employees
+to have a minimum TOEIC score due to the corresponding level of English that is needed on the job. Many
+companies offer English language training to help their employees reach target TOEIC scores, which reflect
+specific levels of proficiency based on professional need.
+
+Also, academic institutions may use certain cut scores to place students in the appropriate English language
+course in their training program or for exit exam purposes.
+
+
+What context do questions in the TOEIC Speaking and
+Writing tests present?
+The TOEIC Speaking and Writing tests are set in contexts appropriate for daily life and the global workplace.
+They include tasks that people might perform in work-related situations or in familiar daily activities that
+are common across cultures. The tests assess English-language speaking and writing proficiency and do not
+require candidates to have specialized knowledge of business.
+
+
+
+6                              EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+If I have a disability, can I still take the TOEIC Speaking and
+Writing tests?
+If you require special testing arrangements because of a disability, please contact your local EPN member
+to discuss your needs at least six weeks in advance of the test date. Your local EPN member will make
+every effort to accommodate you. There is no additional cost for special accommodations. Among the
+accommodations that can be provided are extended testing time, large print, and braille versions of the
+test, or other aids customarily used by the test taker. All requests for accommodations must be approved in
+accordance with TOEIC® program policies and procedures. These procedures are located on the website at
+https://www.ets.org/disabilities/test-takers.html
+
+
+How long does it take to receive scores for the TOEIC
+Speaking and Writing tests after an administration?
+It takes approximately 14 business days to receive your scores for the TOEIC Speaking and Writing tests.
+Contact your local EPN office for specific dates.
+
+
+Do the TOEIC Speaking and Writing tests measure the
+proficiency of listening and reading skills indirectly?
+Language skill levels are related because of the nature of language learning; the skills of listening and
+speaking or of reading and writing are often used together. For most people, there is quite a strong
+correlation among the four language skills. Over time, however, if you practice some skills (for example,
+reading and listening) much more often than you practice others, then the correlation may change. While
+the TOEIC® Listening and Reading tests are indirect measures of speaking and writing proficiency, the TOEIC
+Speaking and Writing tests are more direct measures of productive skills.
+
+
+Which should I take first, the TOEIC® Listening and
+Reading test or the TOEIC Speaking and Writing tests?
+You should take the test that will give you the information or feedback that you need. For example, if you
+want to demonstrate how well you can speak and write in English, then you should take the TOEIC Speaking
+and Writing tests. Similarly, if you want to provide a prospective employer with an indication of your English
+listening and reading skills compared with those of other candidates, then it would be better to take the
+TOEIC Listening and Reading test first. From a learning point of view, it is not important which test you
+decide to take first.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                       7
+Preparing to Take the TOEIC® Speaking and
+Writing Tests
+
+How to Get Ready to Take the TOEIC® Speaking and
+Writing Tests
+The TOEIC® Speaking and Writing tests are not based on the content of any particular English course but,
+rather, on your proficiency — your overall ability to speak or write in English. Improvement in proficiency
+may take some time and is generally achieved through a combination of practice and study. The TOEIC
+Speaking and Writing tests do not test business knowledge, and you are not required to know specialized
+business and technical vocabulary beyond that of a person who uses English in everyday life and work
+activities.
+
+Before taking the TOEIC Speaking and Writing tests, you can do several things to prepare for the tests and to
+improve your English proficiency:
+
+• Become familiar with the test format. You can then focus your attention on the questions themselves
+  rather than on the format. Carefully review the test directions and the sample questions in this handbook.
+• Immerse yourself in the language as frequently as possible and in as many ways as possible if it has
+  been some time since you have had contact with English. Reading, watching TV and videos, listening to
+  recordings, taking an English course, and speaking with friends and colleagues are some of the ways to
+  practice English.
+• Your local EPN office may provide test preparation books to help you prepare for the TOEIC Speaking and
+  Writing tests. Contact your local EPN office for information.
+
+The official TOEIC® website has many resources you may find helpful to familiarize yourself with the test:
+
+• test preparation material
+• scoring information
+• frequently asked questions (FAQs)
+
+
+
+
+8                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Test Day Procedures
+
+During the Test Administration
+• Note taking is allowed. Scratch paper will be provided; you may not bring your own.
+• Try to answer all questions to the best of your ability.
+• When taking the TOEIC® Speaking test:
+  • Make sure your microphone is positioned correctly and speak in your normal speaking tone and volume.
+  • Say as much as you can in the time allowed. Follow directions and speak clearly.
+
+
+Identification Requirements
+All test takers must read Part 1. Depending on whether you will be taking the test within or outside your
+country of citizenship, you must also read either Part 2 or Part 3, as appropriate.
+
+
+Part 1: Information for All Test Takers
+• You must have acceptable and valid I D with a signature and photograph to be admitted to a test center.
+  Expired documents are not acceptable.
+• The photograph on your I D document must be recent and recognizable. Original documents must
+  be presented; copies are not acceptable. Identification requirements are strictly enforced. It is your
+  responsibility to read and understand the instructions and requirements.
+• If you don’t have one government issued I D with both a photograph and a signature, you may present two
+  primary government-issued photo I Ds without signatures.
+• If you arrive at the test center without the required identification, the test administrator will not admit you,
+  you cannot take the test, and you forfeit your test fee.
+
+When registering for the test, you must use exactly the same name that appears on the primary
+identification document you will present at the test center. Make sure to provide your entire first (given
+name) and entire surname (family name). Do not register under a nickname. If the name shown on your
+primary identification does not match the name used at registration, you will not be permitted to take the
+test. Check the name on your registration confirmation document. If the name does not match the name on
+your primary I D document, contact your local EPN office.
+
+• Only misspellings of your name can be corrected at check-in — name changes will not be made. If your
+  name has changed for any reason, including marriage, you must still present primary identification in the
+  name under which you registered, or you will not be permitted to take the test.
+• If the test center administrator questions the ID you present, you will be required to present a secondary ID.
+• If positive confirmation cannot be made, you may be refused admission to the test center and forfeit your
+  test fee. Admittance to the test center does not imply that your form of identification is valid or that your
+  scores will be reported. All reported cases of questionable I D are subject to review and approval by the
+  E T S Office of Testing Integrity and/or the EPN office.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                            9
+• Test center personnel will check your identification before assigning you a seat at the test center. The
+  administrator will check your signature to verify that you are the person in your photo identification.
+• The photograph on your I D document must be recent and recognizable. For example, a ten-year-old
+  photograph taken during childhood is not acceptable.
+
+Acceptable Primary Identification Documents
+• Passport with photograph and signature
+• Driver’s license with photograph and signature
+• State identification with photograph and signature
+• National identification with photograph and signature
+• Military identification with photograph and signature
+
+
+Acceptable Secondary Identification Documents
+If your primary identification is missing either a photograph or signature, you must present one of the
+following secondary I Ds that can be used to meet the photograph or signature requirement; you must
+present one of the following secondary I Ds in addition to your primary I D. Secondary I Ds that can be used
+to meet the photograph or signature requirements are:
+
+• A government-issued identification document that has not expired including, but not limited to, a
+  passport, driver’s license, state identification, national identification, or military identification. (There are
+  some exceptions: see “Unacceptable Identification Documents” below.)
+• Student I D
+
+
+Unacceptable Identification Documents
+• Any expired I D
+• Draft classification card
+• Credit or debit card of any kind
+• Social Security card
+• Learner’s permit or any temporary identification document
+• International driver’s license
+• International student I D
+• Notary-prepared letter or document
+• Employee identification card
+• Birth certificate
+• Photocopy of I D
+• Any document that is presented on a phone or electronic device
+• Any document that is not recognized by a government agency
+
+If you cannot meet the specified I D requirements or if you have questions about I D, please contact your
+local EPN office before registering for the test.
+
+
+
+10                              EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Part 2: If Testing WITHIN Your Country of Citizenship
+Only one form of primary I D is needed if your primary I D document contains a photograph and signature.
+
+Please see the list of acceptable primary I D documents above. However, if the test administrator has any
+concerns about the primary I D document, you will be required to present a secondary I D from the list above.
+
+If your primary I D does not contain your signature, you must either sign the document or present an
+additional I D from the list of secondary identification documents. The secondary I D cannot be expired
+and must contain a recent, recognizable photograph and your signature. If you do not have an I D with a
+photograph and a signature, then you must present two primary I D documents with a photograph.
+
+
+Part 3: If Testing OUTSIDE Your Country of Citizenship
+You must present your passport as your primary identification document (citizens of European, Schengen
+Zone, Gulf Cooperation Council (GCC) Arab Countries or Mercosur Countries, see special requirements on
+this page). If you do not meet this requirement, your test scores may not be reported.
+
+If your passport is not written in English-language letters, you must also present an additional I D from the
+list of secondary identification documents (see “Acceptable Secondary Identification Documents” on the
+previous page) that contains a recent, recognizable photograph and is in English.
+
+If your passport does not contain your signature, you must either sign your passport or present an
+additional I D from the list of secondary identification documents (see “Acceptable Secondary Identification
+Documents” on the previous page).
+
+United States military personnel may present their United States military I D cards for admission to test
+centers. If a military I D card does not contain a photograph and signature, a secondary I D is also required.
+
+
+Testing in European Union/Schengen Zone/Gulf Cooperation Council
+(GCC) Arab Countries or Mercosur Countries
+If you are testing in a European Union, Schengen Zone, Mercosur or Arab States of the Gulf (GCC) country
+other than the one where you reside, you can use your valid national or European identity card, if you have
+one. The card must contain your name; a recent, recognizable photograph; your date of birth and your
+signature. If this I D does not contain all of these elements, you will be required to present a supplemental I D.
+
+
+Testing Procedures and Regulations
+The following procedures and regulations apply during the entire test session, which begins when you are
+admitted to the test center and ends when you leave the test center:
+
+• Dress so that you can adapt to any room temperature.
+
+• Friends or relatives who accompany you to the test center will not be permitted to wait in the test center
+  or be in contact with you while you are taking the test. Except for E T S-authorized observers, visitors are not
+  allowed in the testing room while testing is in progress.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                          11
+• I D verification at the test center may include thumb printing, photographing, video recording, signature
+  comparison, or other forms of electronic I D or biometric confirmation. If you refuse to participate, you will
+  not be permitted to test and you will forfeit the test fee. This is in addition to the requirement that you
+  must present acceptable and valid I D.
+
+• Other than I D, personal items are not allowed in the testing room. Before the test, you will receive
+  instructions from test center staff regarding where to deposit items such as mobile phones, handbags,
+  and study materials. Storage space is limited, so plan accordingly. You will not have access to your
+  personal items during the test or any unscheduled break.
+
+• Test centers assume no responsibility for test taker’s personal belongings.
+
+• The test administrator will assign you a seat.
+• On occasion, weather conditions or other circumstances beyond the control of E T S or the test
+  administrator may require a delayed start or the rescheduling of your test. In the event that a technical
+  problem at the test center makes it necessary to cancel your test session or if it is later determined that
+  your scores could not be reported, you will be offered the opportunity to retest free of charge or receive a
+  full refund of the original test fee.
+• No test taker will be admitted after test materials have been distributed.
+• Using any aid in connection with the test, including pens; mechanical pencils; scan pens or other
+  scanning devices; calculators; calculator or computing watches; analog, digital or smart watches; wearable
+  technology; books; pamphlets; notes; unauthorized scratch paper; rulers; highlighter pens; stereos or
+  radios with headphones; mobile phones; smart phones; watch alarms; stop watches; dictionaries; test
+  preparation materials; translators; and any electronic, listening, recording, scanning or photographic
+  devices is not permitted.
+• Unauthorized paper of any kind is not permitted in the testing room.
+• You must have the test center administrator’s permission to leave the testing room. You may not leave the
+  immediate testing area of the testing room or the test center building during the test session or during
+  any unscheduled break. Any lost time cannot be made up.
+
+• You will be required to sign an electronic or paper confidentiality statement at the test center. If you do
+  not sign the statement, you cannot test, and the test fee will not be refunded.
+
+• Your picture may be taken and reproduced at your testing station. Be sure the correct photograph is
+  displayed on your assigned testing station.
+
+• If you need to leave your seat at any time, raise your hand; timing of the test will not stop.
+
+• If at any time during the test you have a problem with your computer or for any reason need the
+  administrator, raise your hand.
+
+• Testing premises are subject to video recording.
+
+• There is no scheduled break during the TOEIC® Speaking and Writing tests. If you must leave the testing
+  room, you are required to give the test center administrator your identification document(s) before you
+  leave the room.
+Remote Testing: If interested in Remote Testing, please contact your local EPN member for additional
+instructions, policies and procedures.
+
+
+
+
+12                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Report Suspicious Behavior
+Although tests are administered under strict supervision and security measures, testing irregularities may
+sometimes occur. Contact your local EPN office as soon as possible to report any observed behavior that may
+lead to an invalid score. Examples include, but are not limited to:
+
+• Copying from another test taker
+• Taking the test for another person
+• Having access to test questions before the test
+• Providing answers to the test, including proctors and administrators
+• Taking test questions or answers out of a testing room
+• Using unauthorized electronic devices
+• Using a fake I D
+• Accessing or using notes
+
+Report Cheating:
+Web: http://www.etsglobal.org/ml/en/content/security
+Email: tsreturns@ets.org
+Phone: 609-406-5430
+All information will remain strictly confidential.
+
+
+Dismissal from a Testing Session
+A test administrator is authorized to dismiss you from a test session and/or your scores may be withheld and
+ultimately canceled and your test fees forfeited for any actions that violate the policies and procedures set
+forth herein and/or communicated at the test center including, but not limited to, the following:
+
+• Attempting to take the test, or taking the test, for someone else or having someone else take the test
+  for you
+• Failing to provide acceptable identification as described herein, including refusal to allow a photograph
+  and/or fingerprint to be taken
+• Obtaining improper access to the test, a part of the test, or information about the test (this includes
+  having test questions or answers in advance of the test administration and bringing preknowledge of
+  test information into the test center in any form including, but not limited to, identification documents,
+  prohibited devices and any other method listed as an aid in connection to the test)
+• Having a mobile phone, smartphone (e.g., Android or iPhone), tablet or any other electronic, listening,
+  recording, scanning, photographic device, or wearable technology in the test center. If you are found to
+  be in possession of any of these devices before, during or after the test administration, your device may
+  be inspected and/or confiscated and you will be dismissed from the test. Your test fees will be forfeited
+  and your scores will be canceled, even if dismissal is not enforced on the day of the test. You may also be
+  banned from taking any future ETS test.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                         13
+• Creating a disturbance (Disruptive behavior in any form will not be tolerated. The test administrator has
+  sole discretion in determining what constitutes disruptive behavior)
+• Attempting to give or receive assistance (Communication in any form is not permitted during the test
+  administration. Discussion or sharing of test content or answers during the test administration, during
+  breaks, and after the test is prohibited.)
+• Removing or attempting to remove test content from the test center (Under no circumstances may test
+  content or any part of the test content be removed, reproduced and/or disclosed by any means [e.g., hard
+  copy, verbally, electronically] to any person or entity.)
+• Tampering with a computer
+• Attempting to remove scratch paper or a portion of scratch paper from the testing room or using scratch
+  paper before the test, during untimed sections or during breaks. All paper, in its entirety, must be returned
+  to the test center supervisor at the end of the testing session.
+• Bringing a weapon or firearm into the test center
+• Bringing food, beverages, or tobacco into the testing room unless you have received prior approval due to
+  a disability or health-related need
+• Leaving the test center building during the test session or during breaks. (You may not leave the
+  immediate area of the testing room or the test center building without permission during the test or
+  during breaks.)
+• Leaving the testing room without permission
+• Taking excessive or extended unscheduled breaks during the test session (Test center administrators
+  are required to strictly monitor unscheduled breaks and report test takers who take excessive or
+  extended breaks.)
+• Referring to, looking through, or working on any test or test section when not authorized to do so, or
+  working after time has been called
+• Failing to follow any of the test administration regulations in this Examinee Handbook, given by the test
+  administrator/supervisor, or specified in any test materials
+E T S and the local EPN office reserve the right to take any and all actions for failure to comply with test
+administration regulations or the test administrator’s directions or where the validity of the scores is
+questionable. This includes, but is not limited to, barring you from taking any future ETS tests and/or
+withholding or canceling your scores. If your scores are canceled, they will not be reported, and your
+registration and test fees will not be refunded.
+
+
+
+
+14                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Sample Questions
+
+Sample Speaking Test
+Speaking Test Directions
+This is the TOEIC® Speaking test. This test includes eleven questions that measure different aspects of your
+speaking ability. The test lasts approximately 20 minutes.
+
+For each type of question, you will be given specific directions, including the time allowed for preparation
+and speaking.
+
+It is to your advantage to say as much as you can in the time allowed. It is also important that you speak
+clearly and that you answer each question according to the directions.
+
+    Question                                 Task                                 Evaluation Criteria
+                                                                              • Pronunciation
+        1–2                            Read a text aloud
+                                                                              • Intonation and stress
+                                                                              All of the above, plus
+                                                                              • Grammar,
+        3–4                            Describe a picture
+                                                                              • Vocabulary, and
+                                                                              • Cohesion
+                                                                              All of the above, plus
+        5–7                          Respond to questions                     • Relevance of content and
+                                                                              • Completeness of content
+
+       8–10           Respond to questions using information provided         All of the above
+
+         11                           Express an opinion                      All of the above
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                        15
+Questions 1–2
+
+Read a Text Aloud
+There are two Read-a-Text-Aloud questions on the TOEIC Speaking test. In each question, the directions and
+Read-a-Text-Aloud text will appear on your screen.
+
+You will hear the directions being read by the narrator.
+
+After 45 seconds, you will hear “Begin reading aloud now.” Then you will read the text, and your response will
+be recorded. An example is below.
+
+Directions: In this part of the test, you will read aloud the text on the screen. You will have 45 seconds to
+prepare.
+
+Then you will have 45 seconds to read the text aloud.
+
+If you’re shopping, sightseeing, and running around every minute, your vacation can seem like hard work.
+To avoid vacation stress, come to the Blue Valley Inn on beautiful Lake Mead. While staying at our inn, you’ll
+breathe clean country air as you view spectacular sights. With its spacious rooms, swimming pool, and many
+outdoor activities, the inn is the perfect place for a vacation you won’t forget. The Blue Valley Inn prides itself on
+the personal attention it provides for every guest. The Blue Valley motto has always been “A happy guest is our
+greatest treasure.”
+
+Your responses to questions 1 and 2 will each receive two scores: one for pronunciation and one for
+intonation and stress. Following are the scoring guides that will be used to evaluate your response.
+
+
+
+
+16                               EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Scoring Guide for the Read a Text Aloud Task:
+Pronunciation
+  Score                                      Response Description
+           Pronunciation is highly intelligible, though the response may include minor lapses and/or
+    3
+           other language influence.
+           Pronunciation is generally intelligible, though it includes some lapses and/or other language
+    2
+           influence.
+           Pronunciation may be intelligible at times, but significant other language influence interferes
+    1
+           with appropriate delivery of the text.
+    0      No response OR no English in the response OR response is completely unrelated to the test.
+
+
+Scoring Guide for the Read a Text Aloud Task:
+Intonation and Stress
+  Score                                      Response Description
+    3      Use of emphases, pauses, and rising and falling pitch is appropriate to the text.
+           Use of emphases, pauses, and rising and falling pitch is generally appropriate to the text,
+    2
+           though the response includes some lapses and/or moderate other language influence.
+           Use of emphases, pauses, and rising and falling pitch is not appropriate, and the response
+    1
+           includes significant other language influence.
+    0      No response OR no English in the response OR the response is completely unrelated to the test.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                      17
+Questions 3–4
+
+Describe a Picture
+There are two Describe-a-Picture questions on the TOEIC Speaking test. The directions and the picture will
+appear on your screen. You will hear the directions read by the narrator. After 45 seconds, you will hear
+“Begin speaking now.” Then you will describe the picture, and your response will be recorded. An example is
+below.
+
+Directions: In this part of the test, you will describe the picture on your screen in as much detail as you
+can. You will have 45 seconds to prepare your response. Then you will have 30 seconds to speak about the
+picture.
+
+
+
+
+18                            EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Your responses to questions 3 and 4 will be scored using the scoring guide below.
+
+
+Scoring Guide for the Describe a Picture Task:
+
+  Score                                       Response Description
+            The response describes the main features of the picture.
+     3      • The delivery may require some listener effort, but it is generally intelligible.
+            • The choice of vocabulary and use of structures allows coherent expression of ideas.
+            The response is connected to the picture, but meaning may be obscured in places.
+            • The delivery requires some listener effort.
+     2
+            • The choice of vocabulary and use of structures may be limited and may interfere with overall
+              comprehensibility.
+            The response may be connected to the picture, but the speaker’s ability to produce intelligible
+            language is severely limited.
+     1      • The delivery may require significant listener effort.
+            • The choice of vocabulary and use of structures is severely limited OR significantly interferes
+              with comprehensibility.
+     0      No response OR no English in the response OR the response is completely unrelated to the test.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                      19
+Questions 5–7
+
+Respond to Questions
+Questions 5–7 are three short questions about a single topic. The directions will appear on your screen, and
+you will hear the directions read by the narrator. Then the introduction and question 5 will appear on your
+screen and you will hear them read by the narrator. After the narrator reads question 5, there will be a 3
+second pause and then you will hear a beep. Then you will have 15 seconds to answer. Your response will be
+recorded. Then question 6 will appear on your screen and be read by the narrator. After the 3 second pause
+and the beep, you will have 15 seconds to answer. Your response will be recorded. Then question 7 will
+appear on your screen and be read by the narrator. After the 3 second pause and the beep, you will have 30
+seconds to answer. Your response will be recorded. Examples of questions 5, 6, and 7 are below.
+
+Directions: In this part of the test, you will answer three questions. You will have 3 seconds to prepare
+after you hear each question. You will have 15 seconds to respond to Questions 5 and 6, and 30 seconds to
+respond to Question 7.
+
+Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a
+telephone interview about television viewing.
+
+Question 5: How often do you watch television?
+
+Question 6: 	What kinds of programs do you usually watch?
+
+Question 7: Describe your favorite television program.
+
+
+
+
+20                            EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Questions 8–10
+
+Respond to Questions Using Information Provided
+Questions 8–10 are three short questions based on a schedule of events. The directions will appear on your
+screen, and you will hear the directions read by the narrator. Then the schedule will appear on your screen.
+You will have 45 seconds to study the schedule. Then you will hear the beginning of a telephone call. The
+call includes questions about the information in the schedule. After the caller’s first question, there will be
+a 3 second pause and then you will hear a beep. You will have 15 seconds to answer the question as if you
+were speaking on the telephone. Then the caller will ask a second question. The question will be followed by
+a 3 second pause and a beep, and you will have 15 seconds to answer the question. Then the caller will ask
+a third question. This third question will be played twice. After the second time the question is played, there
+will be a 3 second pause and a beep. After the beep, you will have 30 seconds to answer the question.
+
+All questions will refer to the schedule, which will remain on the screen throughout all three questions.
+Examples of questions 8, 9, and 10 are below.
+
+Directions: In this part of the test, you will answer three questions based on the information provided. You
+will have 45 seconds to read the information before the questions begin. You will have three seconds to
+prepare and 15 seconds to respond to Questions 8 and 9. You will hear Question 10 two times. You will have
+three seconds to prepare and 30 seconds to respond to Question 10.
+
+After 45 seconds you will hear:
+
+Hello, I’m calling about a conference on May 27 that I saw advertised in the newspaper. It’s about starting your
+own business. I was hoping you could give me some information.
+
+
+
+
+Question 8:	
+            Could you tell me what time the conference starts and how long it will last?
+
+Question 9:	
+            How much does the conference attendance cost?
+
+Question 10: I may not be available for the full day. Could you give me information about the activities in the
+              morning, before lunchtime?
+
+Your responses to questions 5 through 10 will be scored using the scoring guide below.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                            21
+Scoring Guide for Respond to Questions (Market Survey) and Respond to
+Questions Using Information Provided (Agenda) Tasks:
+
+     Score                                      Response Description
+             The response is a full, relevant, socially appropriate reply to the question. In the case of the
+             Agenda questions, information from the prompt is accurate.
+       3     • The delivery requires little listener effort.
+             • The choice of vocabulary is appropriate.
+             • The use of structures fulfills the demands of the task.
+
+             The response is a partially effective reply to the question, but is not complete, fully
+             appropriate, or in the case of the Agenda questions, fully accurate.
+             • The delivery may require some listener effort but is mostly intelligible.
+             • The choice of vocabulary may be limited or somewhat inexact, although overall meaning is clear.
+       2
+             • The use of structures may require some listener effort for interpretation.
+             • In the case of the Agenda questions, the speaker may locate the relevant information in the
+               prompt but fail to distinguish it from irrelevant information or fail to transform the written
+               language so a listener can easily understand it.
+
+             The response does not answer the question effectively. Relevant information is not
+             conveyed successfully.
+       1     • The delivery may impede or prevent listener comprehension.
+             • The choice of vocabulary may be inaccurate or rely on repetition of the prompt.
+             • The use of structures may interfere with comprehensibility.
+             No response OR no English in the response OR the response is completely unrelated to
+       0
+             the test.
+
+
+
+
+22                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Question 11
+
+Express an Opinion
+There is one Express-an-Opinion question on the TOEIC Speaking test. The directions will appear on your
+screen, and you will hear the directions read by the narrator. After the directions a question will appear on
+your screen, and you will hear the question read by the narrator. After the narrator reads the question, you
+will have 45 seconds to think about your answer. Then you will hear “Begin speaking now.” You will have 60
+seconds to respond. An example follows.
+
+Directions: In this part of the test, you will give your opinion about a specific topic. Be sure to say as much as
+you can in the time allowed. You will have 45 seconds to prepare. Then you will have 60 seconds to speak.
+
+Question:
+
+(Narrator): Some people prefer to take a job that does not pay well but does provide a lot of time off from work.
+What is your opinion about taking a job with a low salary that has a lot of vacation time? Give reasons for your
+opinion.
+
+
+Your response will be scored using the scoring guide that follows.                                    >
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                             23
+Scoring Guide for the Express an Opinion Task:
+
+     Score                                      Response Description
+             The response clearly indicates the speaker’s choice or opinion, and support of the choice or
+             opinion is readily intelligible, sustained, and coherent.
+             The response is characterized by ALL of the following:
+             • The speaker’s choice or opinion is supported with reason(s), details, arguments, or
+               exemplifications; relationships between ideas are clear.
+       5
+             • The speech is clear with generally well-paced flow. It may include minor lapses or minor
+               difficulties with pronunciation or intonation patterns that do not affect overall intelligibility.
+             • Good control of basic and complex structures, as appropriate, is exhibited. Some minor
+               errors may be noticeable but they do not obscure meaning.
+             • The use of vocabulary is effective, with allowance for occasional minor inaccuracy.
+             The response clearly indicates the speaker’s choice or opinion and adequately supports or
+             develops the choice or opinion.
+             • The response explains the reason(s) for the speaker’s choice or opinion, although the
+               explanation may not be fully developed; relationships between ideas are mostly clear, with
+               occasional lapses.
+       4
+             • Minor difficulties with pronunciation, intonation, or pacing are noticeable and may require
+               listener effort at times, although overall intelligibility is not significantly affected.
+             • The response demonstrates fairly automatic and effective use of grammar but may be
+               somewhat limited in the range of structures used.
+             • The use of vocabulary is fairly effective. Some vocabulary may be inaccurate or imprecise.
+             The response expresses a choice, preference, or opinion, but development and support of the
+             choice or opinion is limited.
+             • The response provides at least one reason supporting the choice, preference, or opinion.
+               However, it provides little or no elaboration of the reason, repeats itself with no new
+               information, is vague, or is unclear.
+       3     • The speech is basically intelligible, though listener effort may be needed because of unclear
+               articulation, awkward intonation, or choppy rhythm/pace; meaning may be obscured in
+               places.
+             • The response demonstrates limited control of grammar; for the most part, only basic
+               sentence structures are used successfully.
+             • The use of vocabulary is limited.
+             The response states a choice, preference, or opinion relevant to the prompt, but support for
+             the choice, preference, or opinion is missing, unintelligible, or incoherent.
+             • Consistent difficulties with pronunciation, stress, and intonation cause considerable listener
+               effort; delivery is choppy, fragmented, or telegraphic; there may be long pauses and
+       2
+               frequent hesitations.
+             • Control of grammar severely limits expression of ideas and clarity of connections among
+               ideas.
+             • The use of vocabulary is severely limited or highly repetitious.
+             The response is limited to reading the prompt or the directions aloud OR the response fails to
+       1     state an intelligible choice, preference, or opinion as required by the prompt OR the response
+             consists of isolated words or phrases, or mixtures of the first language and English.
+             No response OR no English in the response OR the response is completely unrelated to the
+       0
+             test.
+
+
+
+24                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Sample Writing Test
+Writing Test Directions
+This is the TOEIC® Writing test. This test includes eight questions that measure different aspects of your
+writing ability. The test lasts approximately one hour.
+
+For each type of question, you will be given specific directions, including the time allowed for writing.
+
+   Question                             Task                                 Evaluation Criteria
+                                                                   • Grammar
+        1–5             Write a sentence based on a picture        • Relevance of the sentences to the
+                                                                     pictures
+                                                                   • Quality and variety of your sentences
+        6–7                 Respond to a written request           • Vocabulary
+                                                                   • Organization
+                                                                   • Whether the opinion is supported with
+                                                                     reasons and/or examples
+         8                     Write an opinion essay              • Grammar
+                                                                   • Vocabulary
+                                                                   • Organization
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                      25
+Questions 1–5
+
+Write a Sentence Based on a Picture
+Questions 1–5 of the TOEIC Writing test are all the same question type. Each question presents a picture on
+your screen. Below the picture are two words. You will use the two words in one sentence to describe the
+picture. You may change the form of the words to fit the grammar of your sentence, but you must use some
+form of both words in one sentence. You will have 8 minutes to complete all 5 questions. An example is
+below.
+
+Directions: In this part of the test, you will write ONE sentence that is based on a picture. With each picture
+you will be given TWO words or phrases that you must use in your sentence. You can change the forms of the
+words and you can use the words in any order.
+
+Your sentences will be scored on
+
+• the appropriate use of grammar, and
+• the relevance of the sentence to the picture.
+
+In this part, you can move to the next question by clicking on Next. If you want to return to a previous
+question, click on Back. You will have 8 minutes to complete this part of the test.
+
+
+
+
+                                             airport terminal / so
+
+
+
+
+26                            EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Your responses will be scored using the scoring guide below.
+
+
+Scoring Guide for Write a Sentence Based on a Picture Task:
+  Score                                       Response Description
+            The response consists of ONE sentence that:
+            • has no grammatical errors,
+     3
+            • contains forms of both key words used appropriately, AND
+            • is consistent with the picture.
+            The response consists of one or more sentences that:
+            • have one or more grammatical errors that do not obscure the meaning,
+     2      • contain BOTH key words, (but they may not be in the same sentence and the form of the
+              word(s) may not be accurate), AND
+            • are consistent with the picture.
+            The response:
+            • has errors that interfere with meaning,
+     1
+            • omits one or both key words, OR
+            • is not consistent with the picture.
+     0      The response is blank, written in a foreign language, or consists of keystroke characters.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                  27
+Questions 6–7
+
+Respond to a Written Request
+There are two Respond-to-a-Written-Request questions on the TOEIC Writing test. In each question, an email
+message will appear on your screen. The directions will say “Read the email.” Below the email will be further
+directions that will tell you what must be included in your response. You will have 10 minutes to read the
+email and respond. Once you begin question 7, you cannot return to question 6. An example is below.
+
+Directions: In this part of the test, you will show how well you can write a response to an email.
+
+Your response will be scored on
+
+• the quality and variety of your sentences,
+• vocabulary, and
+• organization.
+
+You will have 10 minutes to read and answer each email.
+
+Directions: Read the email.
+
+
+  From: Dale City Welcome Committee
+
+  To: New Dale City Residents
+
+  Subject: Welcome to your new home!
+
+  Sent: July 23, 4:32 P.M.
+
+  Welcome! We would like to be the first to welcome you
+  to Dale City. We know that there are many things to do
+  when you move, from finding your way around town to
+  setting up your utilities. Please contact us if you need
+  any help at all.
+
+Directions: Respond to the email. Respond as if you have recently moved to a new city. In your email to the
+committee, make at least TWO requests for information.
+
+
+Your response will be scored using the scoring guide that follows.                                   >
+
+
+28                            EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Scoring Guide for Respond to a Written Request Task:
+
+  Score                                      Response Description
+           The response effectively addresses all the tasks in the prompt using multiple sentences that
+           clearly convey the information, instructions, questions, etc., required by the prompt.
+           • The writer uses organizational logic or appropriate connecting words or both to create
+    4        coherence among sentences.
+           • The tone and register of the response is appropriate for the intended audience.
+           • A few isolated errors in grammar or usage may be present, but they do not obscure the
+             writer’s meaning.
+           The response is mostly successful but falls short in addressing one of the tasks required by the
+           prompt.
+           • The writer omits, responds unsuccessfully, or responds incompletely to ONE of the required
+             tasks.
+    3      • The writer uses organizational logic or appropriate connecting words in at least part of the
+             response.
+           • The writer shows some awareness of audience.
+           • Noticeable errors in grammar and usage may be present; ONE sentence may contain errors
+             that obscure meaning.
+           The response is marked by several weaknesses.
+           • The writer addresses only ONE of the required tasks or unsuccessfully or incompletely
+             addresses TWO OR THREE of the required tasks.
+    2
+           • Connections between ideas may be missing or obscure.
+           • The writer may show little awareness of audience.
+           • Errors in grammar and usage may obscure meaning in MORE THAN ONE sentence.
+           The response is seriously flawed and conveys little or no information, instructions, questions,
+           etc., required by the prompt.
+           • The writer addresses NONE of the required tasks, although the response may include some
+    1        content relevant to stimulus.
+           • Connections between ideas are missing or obscure.
+           • The tone or register may be inappropriate for the audience.
+           • Frequent errors in grammar and usage obscure the writer’s meaning most of the time.
+           A response at this level merely copies words from the prompt or stimulus, rejects the topic or
+    0      is otherwise not connected to the topic, is written in a language other than English, consists of
+           keystroke characters that convey no meaning, or is blank.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                      29
+Question 8
+
+Write an Opinion Essay
+There is one Write-an-Opinion-Essay question on the TOEIC Writing test. The directions and essay question
+will appear on your screen. An example is below.
+
+Directions: In this part of the test, you will write an essay in response to a question that asks you to state,
+explain, and support your opinion on an issue. Typically, an effective essay will contain a minimum of 300
+words.
+
+Your response will be scored on
+
+• whether your opinion is supported with reasons and/or examples,
+• grammar,
+• vocabulary, and
+• organization.
+
+You will have 30 minutes to plan, write, and revise your essay.
+
+Question: There are many ways to find a job: newspaper advertisements, Internet job search Web sites, and
+personal recommendations. What do you think is the best way to find a job? Give reasons or examples to
+support your opinion.
+
+
+Your response will be scored using the scoring guide that follows.                                   >
+
+
+
+
+30                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Scoring Guide for Write an Opinion Essay Task:
+
+  Score                                       Response Description
+           A response at this level largely accomplishes all of the following:
+           • It effectively addresses the topic and task.
+           • It is well organized and well developed, using clearly appropriate explanations,
+             exemplifications, and/or details.
+    5
+           • It displays unity, progression, and coherence.
+           • It displays consistent facility in the use of language, demonstrating syntactic variety,
+             appropriate word choice, and idiomaticity, though it may have minor lexical or grammatical
+             errors.
+           A response at this level largely accomplishes all of the following:
+           • It addresses the topic and task well, though some points may not be fully elaborated.
+           • It is generally well organized and well developed, using appropriate and sufficient
+             explanations, exemplifications, and/or details.
+    4      • Displays unity, progression, and coherence, though it may contain occasional redundancy,
+             digression, or unclear connections.
+           • Displays facility in the use of language, demonstrating syntactic variety and range of
+             vocabulary, though it will probably have occasional noticeable minor errors in structure,
+             word form, or use of idiomatic language that do not interfere with meaning.
+           A response at this level is marked by one or more of the following:
+           • It addresses the topic and task using somewhat developed explanations, exemplifications,
+             and/or details.
+           • It displays unity, progression, and coherence, though connection of ideas may be
+    3
+             occasionally obscured.
+           • It may demonstrate inconsistent facility in sentence formation and word choice that may
+             result in lack of clarity and occasionally obscure meaning.
+           • It may display accurate but limited range of syntactic structures and vocabulary.
+           A response at this level may reveal one or more of the following weaknesses:
+           • Limited development in response to the topic and task.
+           • Inadequate organization or connection of ideas.
+    2      • Inappropriate or insufficient exemplifications, explanations, or details to support or illustrate
+             generalizations in response to the task.
+           • A noticeably inappropriate choice of words or word forms.
+           • An accumulation of errors in sentence structure and/or usage.
+           A response at this level is seriously flawed by one or more of the following weaknesses:
+           • Serious disorganization or underdevelopment.
+    1
+           • Little or no detail, irrelevant specifics, or questionable responsiveness to the task.
+           • Serious and frequent errors in sentence structure or usage.
+           A response at this level merely copies words from the prompt, rejects the topic or is otherwise
+    0      not connected to the topic, is written in a language other than English, consists of keystroke
+           characters that convey no meaning, or is blank.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                      31
+Score Reporting
+
+TOEIC® Speaking and Writing Official Score Certificate
+The TOEIC® Speaking and Writing Official Score Certificate is an acknowledgement of your English
+proficiency. The TOEIC Speaking and Writing Official Score Certificate is available for Public tests only. Official
+Score Certificates will have your photograph printed on it. Official Score Certificates are valid worldwide.
+Contact your local EPN office for more information.
+                                                                                                                                            Speaking and Writing Tests
+Official Score Certificate features:                                                                                          OFFICIAL SCORE CERTIFICATE
+                                                                                                                                                                                                     SPEAKING
+                                                                                                                    Lastname, Firstname                                                                                               Your score
+
+
+• Your name
+                                                                                                                    Name
+                                                                                                                                                                                                                                        160
+                                                                                                                    1000001234567899                           1975/01/27                        0                                                      200
+                                                                                                                    Registration                               Date of birth
+                                                                                                                                                                                                     WRITING
+• Your photo
+                                                                                                                    number                                     (yyyy/mm/dd)
+
+                                                                                                                                                                                                                                             Your score
+
+                                                                                                                    2022/03/16                                 2024/03/15                                                                      180
+                                                                                                                    Test date                                  Valid until
+
+
+• Your Speaking score and/or Writing score                            Country Name Here                             (yyyy/mm/dd)                               (yyyy/mm/dd)
+                                                                                                                                                                                                 0                                                      200
+
+                                                                            Copyright © 2022 by ETS. All rights reserved. ETS, the ETS logo, and TOEIC are registered trademarks of ETS in
+                                                                            the United States and other countries.
+
+                                                                                                                                                                                                                                                 Detach Here
+
+
+
+
+• Your birth date                                                   Your score: 160
+                                                                                                       SPEAKING
+                                                                                                                                                                           Your score: 180
+                                                                                                                                                                                                       WRITING
+
+
+
+
+• Your identification number                                         200
+
+                                                                     180
+                                                                                               Your scaled score is between 160 and 180. Test takers in this
+                                                                                               score range typically can create connected, sustained
+                                                                                               discourse appropriate to the typical workplace. They can
+                                                                                                                                                                            200
+
+                                                                                                                                                                            180
+                                                                                                                                                                                             Your scaled score is between 170 and 190. Test takers in this
+                                                                                                                                                                                             score range typically can communicate straightforward
+                                                                                                                                                                                             information effectively d use reasons, examples, or
+                                                                                               express opinions or respond to complicated requests                                           explanations to support an opinion. When giving
+                                                                     160                                                                                                    160
+                                                                                               effectively. In extended responses, some of the following                                     straightforward information, asking questions, giving
+
+• Your test date                                                     140
+
+                                                                     120
+                                                                                               weaknesses may sometimes occur, but they do not interfere
+                                                                                               with the message:
+
+                                                                                               • minor difficulties with pronunciation, intonation, or hesitation
+                                                                                                                                                                            140
+
+                                                                                                                                                                            120
+                                                                                                                                                                                             instructions, or making requests, their writing is clear, coherent,
+                                                                                                                                                                                             and effective.
+
+                                                                                                                                                                                             When using reasons, examples, or explanations to support
+                                                                                                 when creating language                                                                      an opinion, their writing is generally good. It is generally
+                                                                     100                                                                                                    100
+                                                                                               • some errors when using complex grammatical structures                                       well-organized and uses a variety of sentence structures and
+
+• The date the scores are valid until                                 80
+
+                                                                      60
+                                                                                               • some imprecise vocabulary
+
+                                                                                               Test takers in this score range can also use spoken language
+                                                                                                                                                                              80
+
+                                                                                                                                                                              60
+                                                                                                                                                                                             appropriate vocabulary. It may also include one of the following
+                                                                                                                                                                                             weaknesses:
+
+                                                                                                                                                                                              • occasional unnecessary repetition of ideas or unclear
+                                                                                               to answer questions and give basic information.
+                                                                      40                                                                                                      40                connections between ideas
+                                                                                                                                                                                              • noticeable minor grammatical mistakes or incorrect word
+
+• A watermark on back
+                                                                                               When reading aloud, test takers in this score range are highly
+                                                                      20                                                                                                      20                choices
+                                                                                               intelligible.
+
+                                                                        0                                                                                                      0
+
+
+
+
+• Score descriptors                                                 Pronunciation: Medium
+                                                                    When reading aloud your pronunciation is generally intelligible with some
+                                                                    lapses.
+
+                                                                    Intonation and Stress: Medium
+
+• Pronunciation level*                                              When reading aloud your intonation and stress is generally effective
+
+
+                                                                            Copyright © 2022 by ETS. All rights reserved. ETS, the ETS logo, and TOEIC are registered trademarks of                                    Note: TOEIC scores more than two years old
+                                                                            ETS in the United States and other countries.                                                                                                         cannot be reported or validated.
+
+
+
+
+• Intonation and stress level*
+
+*Applies to TOEIC Speaking test only. These levels will not be reported if you only took the TOEIC Writing test.
+
+
+
+
+32                               EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+TOEIC® Speaking and Writing Official Score Report
+The TOEIC® Speaking and Writing Score Report is an acknowledgment of your English proficiency. The TOEIC
+Speaking and Writing Score Report is available for Institutional tests. The scores from an Institutional test are
+only valid within the issuing institution. Contact your local EPN office for more information.
+
+Score Report features:                                                                                                                 Speaking and Writing Tests
+                                                                                                                       INSTITUTIONAL SCORE REPORT
+                                                                          Smythe, John                                                                                                      SPEAKING
+                                                                          Last Name, First Name
+
+
+• Your name                                                                                                  1975/01/27
+                                                                                                             Date of birth (yyyy/mm/dd)
+                                                                                                                                                        2022/03/16
+                                                                                                                                                        Test date (yyyy/mm/dd)
+                                                                                                                                                                                                                                  Your score
+
+
+                                                                                                                                                                                                                                   160
+                                                                                                             1000009987654321
+• Your Speaking score and/or Writing score
+                                                                                                                                                                                             0                                                        200
+                                                                                                             Registration number
+                                                                                                                                                                                            WRITING
+
+                                                                                                             Cortiva                                                                                                                       Your score
+                                                                                                             USA
+
+• Your birth date                                                                                            Client name and Country name
+
+
+                                                                                                                                                                                                 0
+                                                                                                                                                                                                                                             180
+
+                                                                                                                                                                                                                                                       200
+
+                                                                           Copyright © 2022 by ETS. All rights reserved. ETS, the ETS logo, and TOEIC are registered trademarks of ETS in
+                                                                                                                                                                                                                        TOEIC Institutional Program
+
+
+• Your identification number
+                                                                           the United States and other countries.
+                                                                                                                                                                                                                                                Detach Here
+
+
+
+                                                                                                      SPEAKING                                                                                        WRITING
+                                                                   Your score: 160                                                                                        Your score: 180
+
+• Your test date                                                    200                       Your scaled score is between 160 and 180. Test takers in                     200              Your scaled score is between 170 and 190. Test takers in
+                                                                                              this score range typically can create connected, sustained                                    this score range typically can communicate straightforward
+                                                                    180                       discourse appropriate to the typical workplace. They can                     180              information effectively and use reasons, examples,
+
+• The date the scores are valid until                               160
+
+                                                                    140
+                                                                                              express opinions or respond to complicated requests
+                                                                                              effectively. In extended responses, some of the following
+                                                                                              weaknesses may sometimes occur, but they do not interfere
+                                                                                                                                                                           160
+
+                                                                                                                                                                           140
+                                                                                                                                                                                            or explanations to support an opinion. When giving
+                                                                                                                                                                                            straightforward information, asking questions, giving
+                                                                                                                                                                                            instructions, or making requests, their writing is clear, coherent,
+                                                                                              with the message:                                                                             and effective.
+                                                                    120                                                                                                    120
+                                                                                              • minor difficulties with pronunciation, intonation, or hesitation                            When using reasons, examples, or explanations to support
+
+• A watermark on back                                               100
+
+                                                                     80
+                                                                                                when creating language
+                                                                                              • some errors when using complex grammatical structures
+                                                                                              • some imprecise vocabulary
+                                                                                                                                                                           100
+
+                                                                                                                                                                             80
+                                                                                                                                                                                            an opinion, their writing is generally good. It is generally
+                                                                                                                                                                                            well-organized and uses a variety of sentence structures and
+                                                                                                                                                                                            appropriate vocabulary. It may also include one of the following
+                                                                                                                                                                                            weaknesses:
+                                                                     60                       Test takers in this score range can also use spoken language                   60
+                                                                                                                                                                                             • occasional unnecessary repetition of ideas or unclear
+
+• Score descriptors                                                  40
+
+                                                                     20
+                                                                                              to answer questions and give basic information.
+
+                                                                                              When reading aloud, test takers in this score range are highly
+                                                                                                                                                                             40
+                                                                                                                                                                                               connections between the points that are made
+                                                                                                                                                                                             • noticeable minor grammatical mistakes or incorrect word
+                                                                                                                                                                                               choices
+                                                                                              intelligible.                                                                  20
+
+                                                                       0                                                                                                      0
+
+• Pronunciation level*                                             Pronunciation: Medium
+                                                                   When reading aloud your pronunciation is generally intelligible with some
+                                                                   lapses.
+
+
+• Intonation and stress level*                                     Intonation and Stress: Medium
+                                                                   When reading aloud your intonation and stress is generally effective
+
+
+                                                                           Copyright © 2022 by ETS. All rights reserved. ETS, the ETS logo, and TOEIC are registered trademarks of                                    Note: TOEIC scores more than two years old
+                                                                           ETS in the United States and other countries.                                                                                                         cannot be reported or validated.
+
+
+
+
+Score Holds and Cancellations
+ETS and the local EPN office reserve the right to take any and all actions — including, but not limited to,
+barring you from taking any future ETS tests and/or withholding or canceling your scores — for failure to
+comply with test administration regulations or the test administrator’s directions or where the validity of
+the scores is questionable. If your scores are canceled, they will not be reported, and your registration and
+test fees will not be refunded. ETS and the local EPN office make every effort to report scores that accurately
+reflect the performance of every test taker. Accordingly, ETS standards and procedures for administering
+tests have two primary goals: to give all test takers equal opportunities to demonstrate their abilities, and to
+prevent any test taker from gaining an unfair advantage over others. To promote these objectives, ETS and
+the local EPN office reserve the right to withhold scores or cancel any test score when, in their judgment,
+a testing irregularity occurs, there is an apparent discrepancy in a test taker’s identification, a test taker
+engages in misconduct, a test taker attempts to use the work or ideas of others as his or her own in the essay
+section of the test, or the score is invalid for another reason. ETS and the local EPN office will also exercise
+their right to cancel any test score if they are unable to authenticate the results of any part of a test taker’s
+test. This includes, but is not limited to, the Speaking or Writing portion (for example, different voices or
+more than one voice within a Speaking test). Reviews of scores by ETS are confidential. When, for any of
+the aforementioned reasons, ETS or the local EPN office cancels a test score that has already been reported,
+score recipients are notified that the score has been canceled, but the reason for cancellation is not disclosed
+except when authorized by the test taker or in certain group cases.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                                                                                                                                                                       33
+TOEIC® Speaking and Writing Test Scores
+
+Test Fairness and Score Use
+The ETS TOEIC® program and its authorized local EPN office have taken steps to ensure, to the extent
+possible, that tests and test scores are fair for all test takers, regardless of gender, age, nationality, and test
+taker industry background.
+
+
+Interpreting Scores
+A Speaking test score and a Writing test score will be reported separately and should not be compared to
+each other. There is no combined score. Speaking test scores and Writing test scores are reported on a scale
+of 0 to 200. In addition to scaled scores, test takers will receive an indicator of general skills and abilities
+in Speaking or Writing. Scaled scores for the Speaking test should not be compared to scaled scores for
+the Writing test. Additional information about TOEIC® Speaking and Writing scores can be found at
+https://www.ets.org/toeic/research/score-consistency.html. If you have any questions about score
+interpretation, please contact your local EPN office.
+
+
+Release of Test Results
+Local EPN offices are required to publish score reporting timelines so that test takers can determine, prior
+to registering for a public TOEIC® Speaking and Writing test, when they may expect to receive their score
+certificate. Score certificates may be delayed if any type of security review is required. Test takers must be
+notified if their scores will be delayed or withheld. Depending on local policies, test takers may expect to
+receive their score certificate approximately 14 business days after the test administration.
+
+
+Official Score Certificates and Score Reports
+The official score certificates and score reports will provide you with your score on each section of the test. A
+description of the English-language ability typical of test takers in your proficiency level can be found on our
+website, https://www.ets.org/toeic/resources/scores/score-use.html.
+
+If you take the test through your employer or sponsoring organization this is an institutional test and your
+scores are provided to that organization. It is the responsibility of your employer or organization to provide
+you with a score report, which is only valid internally for that organization. Some organizations will choose to
+only use a score roster and not provide a score report. If you take the test independently during a public test
+administration, you will receive your official score certificate directly from the local EPN office. This official
+score certificate and your scores can be used worldwide. In addition to the section scaled scores, the TOEIC®
+Speaking and Writing Official Score Certificates and score reports provide extra score information.
+
+
+
+
+34                              EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Scaled Scores
+The scaled score indicates your overall performance on each of the tests. The scaled score for each of the
+tests can range from 0 to 200 in increments of 10. Your scores indicate the general proficiency in speaking
+and writing that you have demonstrated by your performance on the tests.
+
+
+Score Proficiency Descriptors
+The official score certificates and score reports provide a description of the English-language abilities typical of
+test takers scoring at a particular scaled score range. There are 8 possible descriptors for the Speaking test and
+9 possible descriptors for the Writing test. The descriptors describe the types of general skills and proficiencies
+in spoken or written English that are common for most people who have achieved a score similar to yours. The
+descriptor associated with the score range that you have achieved will help you understand the strengths and
+weaknesses of your ability to speak or write in English. A complete table of these descriptions is available on
+the ETS website, https://www.ets.org/toeic/resources/scores/score-use.html.
+
+
+      SPEAKING                              WRITING
+ Scaled Score Ranges                   Scaled Score Ranges
+             0–30                                  0–30
+            40–50                                   40
+            60–70                                 50–60
+           80–100                                 70–80
+           110–120                               90–100
+           130–150                               110–130
+           160–180                               140–160
+           190–200                               170–190
+                                                   200
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                           35
+Score Review Requests
+If you feel that your test score does not accurately reflect your performance, you may request a score review
+of your test for a fee. This service is available for up to one month after your test date.
+
+• The test can be reviewed only once.
+• If both sections are to be reviewed, they must be done at the same time.
+• If the score review results in a score change, a revised score report will be provided to you and your score
+  review fee will be refunded.
+• The revised score will become your official score. There is a fee for each section that is rescored. To inquire
+  about fees in your area, contact your local EPN office.
+• Score review results will be provided approximately four weeks after your request is received.
+
+To request a score review, please contact your local EPN office.
+
+
+Testing Irregularities
+“Testing irregularities” refer to problems with the administration of a test. When testing irregularities
+occur, they may affect an individual or group of test takers. Such problems include, without limitation,
+administrative errors, such as improper timing, improper seating, defective materials, or defective
+equipment; improper access to test content; and other disruptions of test administrations such as natural
+disasters and other emergencies. When testing irregularities occur, ETS or your local EPN office may decline
+to score the test(s), or may cancel the scores. When in their judgement it is appropriate to do so, ETS or your
+local EPN office may give affected test takers the opportunity to take the test again as soon as possible
+without charge.
+
+
+Plagiarism
+ETS or the local EPN office reserves the right to cancel the scores of test takers when, in their judgment, there
+is evidence that an essay or speaking response includes, for example, text or ideas that are substantially
+similar to that found in other TOEIC® responses, or the quotation or paraphrasing, without attribution, of
+language or ideas from published and unpublished sources. Such responses do not reflect the independent
+speaking or compositional writing skills that the test seeks to measure.
+
+
+Test Score Data Retention
+Scores are used to measure a test taker’s English proficiency at the time that a test is administered. Because
+English-language skills may improve or decline over time, a score report will not be reissued if two years
+have passed since taking the test. ETS does not require testing centers to retain test administration data
+beyond two years.
+
+
+
+
+36                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Rating of Speaking and Writing Responses
+Speaking
+The Speaking Test responses are digitally recorded and sent to E T S’s Online Network for Evaluation where
+they are scored by certified E T S raters. The Speaking Test includes five different task types. The first four task
+types (Questions 1–10) are rated on a scale of 0 to 3 and the last task type (Question 11) is rated on a scale of
+0 to 5. The sum of all ratings is converted to a scaled score of 0 to 200.
+
+  Question                       Task                         Evaluation                  Score Scale
+                                                        Pronunciation
+       1–2                 Read a text aloud                                                    0–3
+                                                        • Intonation and stress
+                                                        All of the above, plus
+                                                        • Grammar
+       3–4                 Describe a picture                                                   0–3
+                                                        • Vocabulary
+                                                        • Cohesion
+                                                        All of the above, plus
+                                                        • Relevance of content
+       5–7               Respond to questions                                                   0–3
+                                                        • Completeness of
+                                                          content
+                     Respond to questions using
+      8–10                                              All of the above                        0–3
+                        information provided
+       11                 Express an opinion            All of the above                        0–5
+
+
+Writing
+The Writing Test responses are also sent to E T S’s Online Network for Evaluation and scored by certified
+E T S raters. The Writing Test includes three different task types. The first task type (Questions 1–5) is rated
+on a scale of 0 to 3, the second task type (Questions 6–7) is rated on a scale of 0 to 4, and the last task type
+(Question 8) is rated on a scale of 0 to 5. The sum of all ratings is converted to a scaled score of 0 to 200.
+
+  Question                       Task                    Evaluation Criteria              Score Scale
+                                                        • Grammar
+                     Write a sentence based on a        • Relevance of the
+       1–5                                                                                      0–3
+                                picture                   sentences to the
+                                                          pictures
+                                                        • Quality and variety of
+                                                          your sentences
+       6–7           Respond to a written request                                               0–4
+                                                        • Vocabulary
+                                                        • Organization
+                                                        • Whether your opinion
+                                                          is supported with
+                                                          reasons and/or
+        8               Write an opinion essay            examples                              0–5
+                                                        • Grammar
+                                                        • Vocabulary
+                                                        • Organization
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                            37
+Proficiency Descriptors:
+Speaking
+Scale Score Range 190 –200
+Your scaled score is between 190 and 200. Test takers in this score range typically can create connected,
+sustained discourse appropriate to the typical workplace. When they express opinions or respond to
+complicated requests, their speech is highly intelligible. Their use of basic and complex grammar is good and
+their use of vocabulary is accurate and precise.
+
+Test takers in this score range can also use spoken language to answer questions and give basic information.
+
+Their pronunciation and intonation and stress are at all times highly intelligible.
+
+Scale Score Range 160 –180
+Your scaled score is between 160 and 180. Test takers in this score range typically can create connected,
+sustained discourse appropriate to the typical workplace. They can express opinions or respond to
+complicated requests effectively. In extended responses, some of the following weaknesses may sometimes
+occur, but they do not interfere with the message:
+
+• minor difficulties with pronunciation, intonation, or hesitation when creating language
+• some errors when using complex grammatical structures
+• some imprecise vocabulary
+
+Test takers in this score range can also use spoken language to answer questions and give basic information.
+
+When reading aloud, test takers in this score range are highly intelligible.
+
+Scale Score Range 130–150
+Your scaled score is between 130 and 150. Test takers in this score range typically are able to create a relevant
+response when asked to express an opinion or respond to a complicated request. However, at least part of the
+time, the reasons for, or explanations of, the opinion are unclear to a listener. This may be because of the following:
+
+• unclear pronunciation or inappropriate intonation or stress when the speaker must create language
+• mistakes in grammar
+• a limited range of vocabulary
+
+Most of the time, test takers in this score range can answer questions and give basic information. However,
+sometimes their responses are difficult to understand or interpret.
+
+When reading aloud, test takers in this score range are intelligible.
+
+
+
+
+38                              EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Scale Score Range 110–120
+Your scaled score is between 110 and 120. Test takers in this score range typically have limited success at
+expressing an opinion or responding to a complicated request. Responses include problems such as:
+
+• language that is inaccurate, vague, or repetitive
+• minimal or no awareness of audience
+• long pauses and frequent hesitations
+• limited expression of ideas and connections between ideas
+• limited vocabulary
+
+Most of the time, test takers in this score range can answer questions and give basic information. However,
+sometimes their responses are difficult to understand or interpret.
+
+When reading aloud, test takers in this score range are generally intelligible. However, when creating
+language, their pronunciation, intonation, and stress may be inconsistent.
+
+Scale Score Range 80–100
+Your scaled score is between 80 and 100. Test takers in this score range typically are unsuccessful when
+attempting to explain an opinion or respond to a complicated request. The response may be limited to a
+single sentence or part of a sentence. Other problems may include:
+
+• severely limited language use
+• minimal or no audience awareness
+• consistent pronunciation, stress, and intonation difficulties
+• long pauses and frequent hesitations
+• severely limited vocabulary
+
+Most of the time, test takers in this score range cannot answer questions or give basic information.
+
+When reading aloud, test takers in this score range vary in intelligibility. However, when they are creating
+language, they usually have problems with pronunciation and intonation and stress. For more information,
+check the “Read Aloud Pronunciation and Intonation and Stress ratings.”
+
+Scale Score Range 60–70
+Your scaled score is between 60 and 70. Test takers in this score range typically can, with some difficulty, state
+an opinion, but they cannot support the opinion. Any response to a complicated request is severely limited.
+
+Most of the time, test takers in this score range cannot answer questions and give basic information.
+Typically, they have insufficient vocabulary or grammar to create simple descriptions.
+
+When reading aloud, speakers in this score range may be difficult to understand. For more information,
+check the “Read Aloud Pronunciation and Intonation and Stress ratings.”
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                        39
+Scale Score Range 40–50
+Your scaled score is between 40 and 50. Test takers in this score range typically cannot state an opinion or
+support it. They either do not respond to complicated requests or the response is not at all relevant.
+
+In routine social and occupational interactions such as answering questions and giving basic information,
+test takers in this score range are difficult to understand.
+
+When reading aloud, speakers in this score range may be difficult to understand. For more information,
+check the “Read Aloud Pronunciation and Intonation and Stress ratings.”
+
+Scale Score Range 0–30
+Your scaled score is between 0 and 30. Test takers in this score range typically left a significant part of the
+TOEIC® Speaking test unanswered. They may not have the listening or reading skills in English necessary to
+understand the test directions or the content of the test questions.
+
+
+Pronunciation Levels
+Low
+When reading aloud your pronunciation is not generally intelligible.
+
+Medium
+When reading aloud your pronunciation is generally intelligible with some lapses.
+
+High
+When reading aloud your pronunciation is highly intelligible.
+
+
+Intonation and Stress Levels
+(Intonation and Stress refer to your ability to use emphases, pauses, and rising and falling pitch to convey
+meaning to a listener.)
+
+Low
+When reading aloud your use of intonation and stress is generally not effective.
+
+Medium
+When reading aloud your use of intonation and stress is generally effective.
+
+High
+When reading aloud your use of intonation and stress is highly effective.
+
+
+
+
+40                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Proficiency Descriptors:
+Writing
+Scale Score 200
+Your scaled score is 200. Test takers with this scaled score typically can communicate straightforward
+information effectively and use reasons, examples, or explanations to support an opinion.
+
+When using reasons, examples, or explanations to support an opinion, their writing is well-organized and
+well-developed. The use of English is natural, with a variety of sentence structures and appropriate word
+choice, and is grammatically accurate.
+
+When giving straightforward information, asking questions, giving instructions, or making requests, their
+writing is clear, coherent, and effective.
+
+Scale Score Range 170 –190
+Your scaled score is between 170 and 190. Test takers in this score range typically can communicate
+straightforward information effectively and use reasons, examples, or explanations to support an opinion.
+
+When giving straightforward information, asking questions, giving instructions, or making requests, their
+writing is clear, coherent, and effective.
+
+When using reasons, examples, or explanations to support an opinion, their writing is generally good. It is
+generally well-organized and uses a variety of sentence structures and appropriate vocabulary. It may also
+include one of the following weaknesses:
+
+• occasional unnecessary repetition of ideas or unclear connections between ideas
+• noticeable minor grammatical mistakes or incorrect word choices
+
+Scale Score Range 140–160
+Your scaled score is between 140 and 160. Test takers in this score range typically can effectively give
+straightforward information, ask questions, give instructions, or make requests but are only partially
+successful when using reasons, examples, or explanations to support an opinion. When attempting to
+explain an opinion, their writing presents relevant ideas and some support.
+
+Typical weaknesses include:
+
+• not enough specific support and development for the main points
+• unclear connections between the points that are made
+• grammatical mistakes or incorrect word choices
+
+When giving straightforward information, asking questions, giving instructions, or making requests, their
+writing is clear, coherent, and effective.
+
+Scale Score Range 110–130
+Your scaled score is between 110 and 130. Test takers in this score range typically are partially successful
+when giving straightforward information or supporting an opinion with reasons, examples, or explanations.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                       41
+When giving straightforward information, asking questions, giving instructions, or making requests, the
+message omits important information or is partly unintelligible. When attempting to explain an opinion,
+their writing presents relevant ideas and some support.
+
+Typical weaknesses include:
+
+• not providing enough specific support and development for the main points
+• unclear connections between the points that are made
+• grammatical mistakes or incorrect word choices
+
+Scale Score Range 90–100
+Your scaled score is between 90 and 100. Test takers in this score range typically are at least partially
+successful when giving straightforward information. However, when supporting an opinion with reasons,
+examples, or explanations, they are mostly unsuccessful.
+
+When giving straightforward information, asking questions, giving instructions, or making requests, the
+message omits important information or is partly unintelligible.
+
+When attempting to explain an opinion, significant weaknesses that interfere with communication occur, such as:
+
+• not providing enough examples, explanations, or details to support the opinion or they are inappropriate
+• inadequate organization or connection of ideas
+• limited development of ideas
+• serious grammatical mistakes or incorrect word choices
+
+Scale Score Range 70–80
+Your scaled score is between 70 and 80. Test takers in this score range typically have some developing ability
+to express an opinion and to give straightforward information. However, communication is limited.
+
+When attempting to explain an opinion, significant weaknesses that interfere with communication occur,
+such as:
+
+• not providing enough examples, explanations, or details to support the opinion or they are inappropriate
+• inadequate organization or connection of ideas
+• limited development of ideas
+• serious grammatical mistakes or incorrect word choices
+
+When giving straightforward information, asking questions, giving instructions, or making requests,
+the responses do not successfully complete the task because of:
+
+• missing information
+• missing or obscure connections between sentences and/or
+• many grammatical mistakes or incorrect word choices
+
+Test takers in this score range have some ability to produce grammatically correct sentences, but they are
+inconsistent.
+
+
+
+
+42                            EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Scale Score Range 50–60
+Your scaled score is between 50 and 60. Test takers in this score range typically have limited ability to express
+an opinion and to give straightforward information. When attempting to explain an opinion, the responses
+show one of the following serious flaws:
+
+• serious disorganization or underdevelopment of ideas
+• little or no detail or irrelevant specifics
+• serious and frequent grammatical mistakes or incorrect word choices
+
+When giving straightforward information, asking questions, giving instructions, or making requests,
+the responses do not successfully complete the task because of:
+
+• missing information
+• missing or obscure connections between sentences and/or
+• many grammatical mistakes or incorrect word choices
+
+Test takers in this score range have some ability to produce grammatically correct sentences, but they are
+inconsistent.
+
+Scale Score 40
+Your scaled score is 40. Test takers with this scaled score typically have only very limited ability to express an
+opinion and give straightforward information. When attempting to explain an opinion, the responses show
+one of the following serious flaws:
+
+• serious disorganization or underdevelopment of ideas
+• little or no detail or irrelevant specifics
+• serious and frequent grammatical mistakes or incorrect word choices
+
+Test takers with this scaled score cannot give straightforward information. Typical weaknesses include:
+
+• not including any of the important information
+• missing or obscure connections between ideas
+• frequent grammatical mistakes or incorrect word choices
+Test takers with this scaled score are unable to produce grammatically correct sentences.
+
+Scale Score Range 0–30
+Your scaled score is between 0 and 30. Test takers in this score range typically left part or parts of the TOEIC®
+Writing test unanswered. Test takers in this score range may need to improve their reading ability in order to
+understand the test directions and the content of test questions.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                         43
+Score Reliability
+To ensure the reliability of all of the TOEIC Speaking and Writing tests, ETS adheres to a stringent 10-step
+process:
+
+1. E T S recruits highly qualified applicants to be raters.
+2. E T S reviews applicants’ résumés and selects the best-qualified candidates to participate in rater training.
+3. Rater candidates participate in extensive online training in which they train by scoring authentic
+   responses.
+4. Raters must qualify to score by first passing a certification test. Only certified raters may score E T S tests.
+   This testing demonstrates that raters can score accurately.
+5. Scoring leaders receive special training on difficult-to-score samples.
+6. Raters use carefully developed rubrics and guidelines.
+7. Raters must pass a calibration test before every scoring session. This testing ensures that raters are
+   scoring accurately that day.
+8. Scoring leaders monitor raters throughout the scoring process. If a rater is not scoring accurately, the
+   scoring leader excludes the rater from scoring.
+9. Scoring leaders and test developers use statistical reports to monitor rater performance during and after
+   every scoring session.
+10. Statisticians review and analyze all scoring results before scores are released.
+
+
+
+
+44                              EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Policies and Guidelines for the Use of TOEIC®
+Speaking and Writing Test Scores
+
+Introduction
+These policies and guidelines provide information about the appropriate use of TOEIC® Speaking and Writing
+test scores for corporations or schools that use the scores in making hiring, evaluation, and career promotion
+decisions, as well as school-related decisions. They are also intended to protect test takers from unfair
+decisions that may result from inappropriate use of scores. Adherence to the guidelines is important.
+
+The TOEIC® program and its local EPN office have a particular obligation to inform users of the appropriate
+uses of TOEIC Speaking and Writing test scores, and to identify and attempt to rectify instances of misuse.
+
+To this end, the following policies and guidelines are available to all TOEIC Speaking and Writing test takers,
+institutions, and organizations that are recipients of TOEIC Speaking and Writing test scores.
+
+
+Policies
+In recognition of their obligation to ensure the appropriate use of TOEIC Speaking and Writing test scores,
+the TOEIC program and its local EPN office developed policies designed to make official score certificates and
+score reports available only to approved recipients, to protect the confidentiality of test taker scores, and to
+follow up on cases of possible misuse of scores. The policies are discussed below.
+
+
+Confidentiality
+TOEIC Speaking and Writing test scores, whether for an individual or aggregated for an institution, are
+confidential and can be released only by authorization of the individual or institution or by compulsion of
+legal process.
+
+Confidentiality of Scores
+The TOEIC program protects the information that is stored in data or research files held by E T S from
+unauthorized disclosure. Under certain specific conditions, this data may be shared.
+• E T S’s goal is to report valid scores, ones that reflect the test taker’s own unaided abilities. In the interest of
+  that goal, E T S and the local EPN office reserve the right to share any and all information in its possession
+  about a test taker and the terms and conditions of test taking with (a) any entity which E T S recognizes as
+  an authorized user of TOEIC test scores, including without limitation any entity to which E T S reports scores
+  at the test taker’s request, and (b) any government agency responsible for administration or enforcement
+  of U.S. criminal and/or immigration laws.
+• That information includes, but is not limited to, test taker identifying information, information concerning
+  the conduct and findings of any test security investigation, and information regarding the test center
+  where the test was taken.
+• Your score record and the documents you complete that are retained by E T S (for example, your
+  photograph) may be released to third parties such as government agencies or parties to a lawsuit if
+  requested pursuant to a subpoena or required by applicable law.
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                            45
+We recognize test takers’ rights to privacy with regard to information that is stored in data or research files
+held by ETS and the local EPN office and our responsibility to protect test takers from unauthorized disclosure
+of the information. For more information please visit www.ets.org/legal/privacy.
+
+
+Encouragement of Appropriate Use and Investigation of
+Reported Misuse
+All organizational users of TOEIC scores have an obligation to use the scores in accordance with the
+guidelines that follow (i.e., using multiple criteria, accepting only official TOEIC scores, etc.). Organizations
+have a responsibility to ensure that all individuals using TOEIC scores are aware of these guidelines and to
+monitor the use of the scores, correcting instances of misuse when they are identified. The TOEIC program
+and local EPN office are available to assist institutions in resolving score-misuse issues.
+
+
+Score Verification
+Score users have the ability to verify score reports sent directly to them by test takers. Only score reports
+from the Public Testing Program will be verified. At the written request of the institution or agency, E T S will
+verify the official scores recorded for you within the last two years. E T S or its authorized representative will
+also verify your score information at the request of any institution or agency that has a copy of your score
+report.
+
+
+Guidelines
+• Use Multiple Criteria: Regardless of the decision to be made, multiple sources of information should
+  be used to ensure fairness and to balance the limitations of any single measure of knowledge, skills, or
+  abilities. These sources may include graduate or undergraduate grade point average, years of experience
+  in the target position, and recommendations from past supervisors and colleagues. When used in
+  conjunction with other criteria, TOEIC Speaking and Writing test scores can be a powerful tool in making
+  hiring, evaluation, promotion, or school-related decisions.
+• Accept Only Official TOEIC® Speaking and Writing Official Score Certificates and Score Reports. The
+  only official certificates and reports of TOEIC Speaking and Writing test scores are those issued by ETS or
+  by the local EPN office. If an organization administers a TOEIC test internally, with E T S knowledge and
+  approval, it can obtain and keep score reports of that test. However, those scores are intended for the use
+  of the institution sponsoring the administration and not intended for use by other entities.
+  Scores obtained from other sources should not be accepted. If there is a question about the authenticity of
+  an official score certificate, the question should be referred to the local EPN office, who will then verify the
+  accuracy of the scores and whether an official certificate was issued.
+
+• Maintain Confidentiality of TOEIC Speaking and Writing Test Scores. All individuals who have access
+  to TOEIC Speaking and Writing test scores should be aware of the confidential nature of the scores and
+  agree to maintain their confidentiality. Policies should be developed and implemented to ensure that
+  confidentiality is maintained.
+
+
+
+
+46                             EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED
+Normally Appropriate Uses and Misuses of TOEIC
+Speaking and Writing Test Scores
+The suitability of the TOEIC Speaking and Writing tests for a particular use should be explicitly examined
+before using test scores for that particular purpose. The following list of appropriate uses of TOEIC Speaking
+and Writing test scores is based on the policies and guidelines previously outlined. The list is meant to be
+illustrative, not exhaustive. There may be other appropriate uses of TOEIC Speaking and Writing test scores,
+but any uses other than those listed below should be discussed in advance with TOEIC® program staff and its
+local EPN office to determine appropriateness.
+
+If a use other than those appropriate uses listed below is contemplated, it will be important for the user to
+validate the use of scores for that purpose. TOEIC program staff and its local EPN office will provide advice on
+the design of such validity studies.
+
+
+Appropriate Uses
+Used along with other sources of information, and provided all applicable guidelines are followed, test
+scores for the TOEIC® Speaking and Writing tests are suitable for the uses described below.
+
+1. Hiring of applicants for an open position within a corporation or organization where workplace/everyday-
+   life English is a required job skill
+2. Placement of applicants or candidates within a corporation or organization where workplace/everyday-life
+   English is a required job skill
+3. Promotion of candidates within a corporation or organization where workplace/everyday-life English is a
+   required job skill
+4. Measurement of workplace/everyday-life English proficiency levels of students in schools
+5. Measurement of individuals’ progress in workplace/everyday-life English proficiency levels over time
+
+Misuse
+Any use of test scores for purposes other than those listed should be discussed with ETS before being
+implemented.
+
+
+Comments
+Test takers can provide comments during the test administration by asking the test supervisor for the
+Candidate Comment Form.
+
+If you have additional questions or comments regarding the TOEIC Speaking and Writing tests, please
+contact your local EPN office at www.ets.org/epn_directory or TOEIC program:
+
+ETS
+Rosedale Road
+Princeton, NJ 08541
+toeic@ets.org
+
+
+
+
+EXAMINEE HANDBOOK — TOEIC® SPEAKING & WRITING TESTS, COMPUTER DELIVERED                                       47
+For more than 45 years as an industry leader,
+the TOEIC® program has set the global standard
+for assessing English-language communication
+skills needed in the workplace. With about seven
+million tests administered every year, the TOEIC
+tests are the most widely used around the world,
+with 14,000+ organizations across more than
+160 countries trusting TOEIC scores to inform the
+decisions that matter.
+
+
+
+
+Copyright © 2025 by ETS. ETS and TOEIC are registered trademarks of ETS in the United States and other
+countries. The Eight-Point logo is a trademark of ETS (#10687).                                          159153-114854 • UNLWEB925
+
+                                                                                                                 846758
+www.ets.org
+

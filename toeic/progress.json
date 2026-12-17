@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-15",
+  "profile": {
+    "target_lr": 800,
+    "target_sw": 250,
+    "deadline": "2027-02-01",
+    "daily_minutes": 31,
+    "test_date": null,
+    "baseline_lr": null,
+    "baseline_sw": null
+  },
+  "skill_estimates": {
+    "listening": null,
+    "reading": null,
+    "speaking": null,
+    "writing": null
+  },
+  "sessions": [
+    {
+      "id": "s_mxohb2qa_h1qm9",
+      "date": "2026-12-15",
+      "skill": "speaking",
+      "part": "Q1-2",
+      "mode": "diagnostic",
+      "minutes": 12,
+      "items": 0,
+      "correct": 0,
+      "accuracy": null,
+      "tags": [
+        "pronunciation",
+        "word-stress",
+        "numbers",
+        "final-consonants"
+      ],
+      "notes": "Read-aloud baseline. Q1 estimate 1/3, Q2 estimate 1/3. Main issues: final consonants and clusters, multisyllabic stress, dates and digits, speed 120-140 WPM with breakdown."
+    }
+  ],
+  "mocks": [],
+  "errors": [],
+  "checkpoints": []
+}

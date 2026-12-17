@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+audio/recordings/*
+!audio/recordings/README.md
+.DS_Store

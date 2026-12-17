@@ -1,0 +1,22 @@
+{
+  "set_id": "L2-20261215-01",
+  "segments": [
+    {"group_id": "L2-001", "speaker": "N", "voice": "en-US-AriaNeural", "text": "Number one.", "pause_ms": 500},
+    {"group_id": "L2-001", "speaker": "M", "voice": "en-US-GuyNeural", "text": "Where did you leave the signed contracts from Tuesday's meeting?", "pause_ms": 700},
+    {"group_id": "L2-001", "speaker": "W", "voice": "en-US-JennyNeural", "text": "They're in the top drawer of the filing cabinet.", "pause_ms": 700},
+    {"group_id": "L2-001", "speaker": "M", "voice": "en-US-ChristopherNeural", "text": "Yes, I met with him on Tuesday.", "pause_ms": 700},
+    {"group_id": "L2-001", "speaker": "W", "voice": "en-US-AriaNeural", "text": "The meeting lasted about an hour.", "pause_ms": 1600},
+
+    {"group_id": "L2-002", "speaker": "N", "voice": "en-US-AriaNeural", "text": "Number two.", "pause_ms": 500},
+    {"group_id": "L2-002", "speaker": "W", "voice": "en-US-JennyNeural", "text": "I'm afraid the projector in the conference room has stopped working, and the client presentation begins in ten minutes.", "pause_ms": 800},
+    {"group_id": "L2-002", "speaker": "M", "voice": "en-US-GuyNeural", "text": "I'll contact the technical support team right away.", "pause_ms": 700},
+    {"group_id": "L2-002", "speaker": "W", "voice": "en-US-AriaNeural", "text": "No, I haven't met the client before.", "pause_ms": 700},
+    {"group_id": "L2-002", "speaker": "M", "voice": "en-US-ChristopherNeural", "text": "The conference room is on the second floor.", "pause_ms": 1600},
+
+    {"group_id": "L2-003", "speaker": "N", "voice": "en-US-AriaNeural", "text": "Number three.", "pause_ms": 500},
+    {"group_id": "L2-003", "speaker": "M", "voice": "en-US-GuyNeural", "text": "Why don't we move the budget review to Thursday afternoon?", "pause_ms": 700},
+    {"group_id": "L2-003", "speaker": "W", "voice": "en-US-AriaNeural", "text": "Because the final figures aren't ready yet.", "pause_ms": 700},
+    {"group_id": "L2-003", "speaker": "W", "voice": "en-US-JennyNeural", "text": "Thursday afternoon is fine. I'm free after two.", "pause_ms": 700},
+    {"group_id": "L2-003", "speaker": "M", "voice": "en-US-ChristopherNeural", "text": "I haven't reviewed the budget this month.", "pause_ms": 1200}
+  ]
+}

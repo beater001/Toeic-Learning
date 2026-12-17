@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "cards": [
+    {
+      "id": "v_mxohb2qz_hx3ho",
+      "word": "badge",
+      "pos": "noun",
+      "ipa": null,
+      "definition": "a small card showing who you are, worn or carried at work or events",
+      "example": "Please bring your employee badge to the entrance.",
+      "source": "",
+      "tags": [
+        "workplace",
+        "pronunciation"
+      ],
+      "ease": 2.5,
+      "interval": 1,
+      "reps": 1,
+      "lapses": 0,
+      "due": "2026-12-18",
+      "created": "2026-12-15",
+      "last_review": "2026-12-17",
+      "last_grade": "good"
+    },
+    {
+      "id": "v_mxohb2ro_7yydb",
+      "word": "representative",
+      "pos": "noun",
+      "ipa": null,
+      "definition": "a person chosen to speak or act for a group",
+      "example": "Each department should send two representatives.",
+      "source": "",
+      "tags": [
+        "workplace",
+        "pronunciation"
+      ],
+      "ease": 2.5,
+      "interval": 1,
+      "reps": 1,
+      "lapses": 0,
+      "due": "2026-12-18",
+      "created": "2026-12-15",
+      "last_review": "2026-12-17",
+      "last_grade": "good"
+    },
+    {
+      "id": "v_mxohb2sg_cyd4n",
+      "word": "additional",
+      "pos": "adjective",
+      "ipa": null,
+      "definition": "extra; more than what already exists",
+      "example": "Parking is available at no additional cost.",
+      "source": "",
+      "tags": [
+        "business",
+        "pronunciation"
+      ],
+      "ease": 2.5,
+      "interval": 1,
+      "reps": 1,
+      "lapses": 0,
+      "due": "2026-12-18",
+      "created": "2026-12-15",
+      "last_review": "2026-12-17",
+      "last_grade": "good"
+    },
+    {
+      "id": "v_mxohb2t6_dlfko",
+      "word": "agenda",
+      "pos": "noun",
+      "ipa": null,
+      "definition": "a list of items to be discussed at a meeting",
+      "example": "The agenda will be distributed next week.",
+      "source": "",
+      "tags": [
+        "meetings",
+        "pronunciation"
+      ],
+      "ease": 2.5,
+      "interval": 0,
+      "reps": 0,
+      "lapses": 0,
+      "due": "2026-12-15",
+      "created": "2026-12-15",
+      "last_review": null,
+      "last_grade": null
+    }
+  ]
+}
